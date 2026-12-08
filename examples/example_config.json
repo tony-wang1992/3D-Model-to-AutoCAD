@@ -1,0 +1,56 @@
+{
+  "input": "samples/flange_housing.step",
+  "output": "output/flange_housing_full_sheet.dxf",
+  "projection": "first",
+  "views": ["front", "top", "left", "right"],
+  "hidden_lines": true,
+  "hidden_per_view": {
+    "right": false
+  },
+  "center_lines": true,
+  "tangent_edges": false,
+  "hlr_mode": "exact",
+  "paper": "A3",
+  "scale": "auto",
+  "overall_dimensions": true,
+  "sections": [
+    {
+      "name": "A",
+      "mode": "half",
+      "half_side": "right",
+      "plane": "front",
+      "offset": 0.0,
+      "replace": "front",
+      "mark_on": "top",
+      "hidden": false,
+      "label": "A-A (半剖主视图)"
+    },
+    {
+      "name": "B",
+      "mode": "stepped",
+      "plane": "front",
+      "offset": 0.0,
+      "step_offset2": 25.0,
+      "step_split_u": 12.0,
+      "replace": null,
+      "mark_on": "top",
+      "hidden": false,
+      "label": "B-B (阶梯剖)"
+    }
+  ],
+  "custom_views": [
+    {
+      "name": "ISO",
+      "dir": "iso",
+      "hidden": false,
+      "label": "正等轴测图"
+    }
+  ],
+  "title_block": {
+    "part_name": "阶梯法兰轴承座",
+    "drawing_no": "JX-2026-01",
+    "material": "HT250",
+    "company": "机械工程数字化设计中心",
+    "designer": "CAD-Converter"
+  }
+}

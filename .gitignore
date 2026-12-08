@@ -1,0 +1,16 @@
+# Python 虚拟环境与字节码缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller 构建临时目录与本地二进制成品（EXE 成品通过 GitHub Releases 发布）
+build/
+dist/
+release/
+*.spec
+
+# 本地运行临时输出（保留 docs/images 中的展示图与 samples 中的标准 STEP 样件）
+output/
+*.log
